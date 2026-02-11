@@ -1,0 +1,136 @@
+2026-02-10 22:49:12,403 - INFO - test_Credkart_registration_003 - 129 - Testcase test_Credkart_login_002 is started
+2026-02-10 22:49:12,403 - INFO - test_Credkart_registration_003 - 129 - Testcase test_Credkart_login_002 is started
+2026-02-10 22:49:12,445 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-10 22:49:12,445 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-10 22:49:12,445 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-10 22:49:12,445 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-10 22:49:13,008 - INFO - test_Credkart_registration_003 - 131 - Opening browser and getting https://automation.credence.in/register
+2026-02-10 22:49:13,008 - INFO - test_Credkart_registration_003 - 131 - Opening browser and getting https://automation.credence.in/register
+2026-02-10 22:49:13,013 - INFO - test_Credkart_registration_003 - 134 - Generated fake data for username--> cbrown and email --> millercory@example.com
+2026-02-10 22:49:13,013 - INFO - test_Credkart_registration_003 - 134 - Generated fake data for username--> cbrown and email --> millercory@example.com
+2026-02-10 22:49:13,013 - INFO - test_Credkart_registration_003 - 138 - Entering the Username--> cbrown
+2026-02-10 22:49:13,013 - INFO - test_Credkart_registration_003 - 138 - Entering the Username--> cbrown
+2026-02-10 22:49:13,433 - INFO - test_verify_Credkart_url_001 - 46 - Testcase test_verify_Credkart_url_001 is started
+2026-02-10 22:49:13,433 - INFO - test_verify_Credkart_url_001 - 46 - Testcase test_verify_Credkart_url_001 is started
+2026-02-10 22:49:13,696 - INFO - test_verify_Credkart_url_001 - 48 - Opening browser and getting https://automation.credence.in/login
+2026-02-10 22:49:13,696 - INFO - test_verify_Credkart_url_001 - 48 - Opening browser and getting https://automation.credence.in/login
+2026-02-10 22:49:13,696 - INFO - test_verify_Credkart_url_001 - 49 - Checking driver title
+2026-02-10 22:49:13,696 - INFO - test_verify_Credkart_url_001 - 49 - Checking driver title
+2026-02-10 22:49:13,774 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-10 22:49:13,774 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-10 22:49:13,774 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-10 22:49:13,774 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-10 22:49:13,847 - INFO - test_Credkart_registration_003 - 141 - Entering the Email--> millercory@example.com
+2026-02-10 22:49:13,847 - INFO - test_Credkart_registration_003 - 141 - Entering the Email--> millercory@example.com
+2026-02-10 22:49:14,152 - INFO - test_verify_Credkart_url_001 - 51 - Testcase test_verify_Credkart_url_001 is passed
+2026-02-10 22:49:14,152 - INFO - test_verify_Credkart_url_001 - 51 - Testcase test_verify_Credkart_url_001 is passed
+2026-02-10 22:49:14,153 - INFO - test_verify_Credkart_url_001 - 52 - Taking screenshot
+2026-02-10 22:49:14,153 - INFO - test_verify_Credkart_url_001 - 52 - Taking screenshot
+2026-02-10 22:49:14,322 - INFO - test_Credkart_login_002 - 66 - Testcase test_Credkart_login_002 is started
+2026-02-10 22:49:14,322 - INFO - test_Credkart_login_002 - 66 - Testcase test_Credkart_login_002 is started
+2026-02-10 22:49:14,348 - INFO - test_Credkart_registration_003 - 144 - Entering the Password
+2026-02-10 22:49:14,348 - INFO - test_Credkart_registration_003 - 144 - Entering the Password
+2026-02-10 22:49:14,498 - INFO - test_verify_Credkart_url_001 - 59 - Testcase test_verify_Credkart_url_001 is completed
+2026-02-10 22:49:14,498 - INFO - test_verify_Credkart_url_001 - 59 - Testcase test_verify_Credkart_url_001 is completed
+2026-02-10 22:49:14,535 - INFO - test_Credkart_registration_003 - 147 - Entering the Confirm Password
+2026-02-10 22:49:14,535 - INFO - test_Credkart_registration_003 - 147 - Entering the Confirm Password
+2026-02-10 22:49:14,648 - INFO - test_Credkart_registration_003 - 150 - Clicking on register button
+2026-02-10 22:49:14,648 - INFO - test_Credkart_registration_003 - 150 - Clicking on register button
+2026-02-10 22:49:14,945 - INFO - test_Credkart_login_002 - 68 - Opening browser and getting https://automation.credence.in/login
+2026-02-10 22:49:14,945 - INFO - test_Credkart_login_002 - 68 - Opening browser and getting https://automation.credence.in/login
+2026-02-10 22:49:14,946 - INFO - test_Credkart_login_002 - 77 - Entering the Email Credencetest@test.com
+2026-02-10 22:49:14,946 - INFO - test_Credkart_login_002 - 77 - Entering the Email Credencetest@test.com
+2026-02-10 22:49:15,190 - INFO - test_Credkart_login_002 - 84 - Entering the password
+2026-02-10 22:49:15,190 - INFO - test_Credkart_login_002 - 84 - Entering the password
+2026-02-10 22:49:15,303 - INFO - test_Credkart_login_002 - 90 - Clicking on login button
+2026-02-10 22:49:15,303 - INFO - test_Credkart_login_002 - 90 - Clicking on login button
+2026-02-10 22:49:15,452 - INFO - test_Credkart_login_002 - 110 - Checking the login status
+2026-02-10 22:49:15,452 - INFO - test_Credkart_login_002 - 110 - Checking the login status
+2026-02-10 22:49:15,900 - INFO - test_Credkart_registration_003 - 154 - User registration successful and taking screenshot
+2026-02-10 22:49:15,900 - INFO - test_Credkart_registration_003 - 154 - User registration successful and taking screenshot
+2026-02-10 22:49:16,148 - INFO - test_Credkart_registration_003 - 156 - Clicking on menu button
+2026-02-10 22:49:16,148 - INFO - test_Credkart_registration_003 - 156 - Clicking on menu button
+2026-02-10 22:49:16,379 - INFO - test_Credkart_registration_003 - 158 - Clicking on logout button
+2026-02-10 22:49:16,379 - INFO - test_Credkart_registration_003 - 158 - Clicking on logout button
+2026-02-10 22:49:16,478 - INFO - test_Credkart_login_002 - 112 - User login successful and taking screenshot
+2026-02-10 22:49:16,478 - INFO - test_Credkart_login_002 - 112 - User login successful and taking screenshot
+2026-02-10 22:49:16,622 - INFO - test_Credkart_registration_003 - 164 - Testcase test_Credkart_registration_003 is completed
+2026-02-10 22:49:16,622 - INFO - test_Credkart_registration_003 - 164 - Testcase test_Credkart_registration_003 is completed
+2026-02-10 22:49:16,657 - INFO - test_Credkart_login_002 - 114 - Clicking on menu button
+2026-02-10 22:49:16,657 - INFO - test_Credkart_login_002 - 114 - Clicking on menu button
+2026-02-10 22:49:16,782 - INFO - test_Credkart_login_002 - 116 - Clicking on logout button
+2026-02-10 22:49:16,782 - INFO - test_Credkart_login_002 - 116 - Clicking on logout button
+2026-02-10 22:49:16,897 - INFO - test_Credkart_login_002 - 122 - Testcase test_Credkart_login_002 is completed
+2026-02-10 22:49:16,897 - INFO - test_Credkart_login_002 - 122 - Testcase test_Credkart_login_002 is completed
+2026-02-11 16:14:04,451 - INFO - test_Credkart_registration_003 - 129 - Testcase test_Credkart_login_002 is started
+2026-02-11 16:14:04,451 - INFO - test_Credkart_registration_003 - 129 - Testcase test_Credkart_login_002 is started
+2026-02-11 16:14:05,061 - INFO - test_Credkart_login_002 - 66 - Testcase test_Credkart_login_002 is started
+2026-02-11 16:14:05,061 - INFO - test_Credkart_login_002 - 66 - Testcase test_Credkart_login_002 is started
+2026-02-11 16:14:05,639 - INFO - test_verify_Credkart_url_001 - 46 - Testcase test_verify_Credkart_url_001 is started
+2026-02-11 16:14:05,639 - INFO - test_verify_Credkart_url_001 - 46 - Testcase test_verify_Credkart_url_001 is started
+2026-02-11 16:14:05,696 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-11 16:14:05,696 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-11 16:14:05,696 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-11 16:14:05,696 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-11 16:14:06,017 - INFO - test_verify_Credkart_url_001 - 48 - Opening browser and getting https://automation.credence.in/login
+2026-02-11 16:14:06,017 - INFO - test_verify_Credkart_url_001 - 48 - Opening browser and getting https://automation.credence.in/login
+2026-02-11 16:14:06,017 - INFO - test_verify_Credkart_url_001 - 49 - Checking driver title
+2026-02-11 16:14:06,017 - INFO - test_verify_Credkart_url_001 - 49 - Checking driver title
+2026-02-11 16:14:06,136 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-11 16:14:06,136 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-11 16:14:06,136 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-11 16:14:06,136 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-11 16:14:06,207 - INFO - test_verify_Credkart_url_001 - 51 - Testcase test_verify_Credkart_url_001 is passed
+2026-02-11 16:14:06,207 - INFO - test_verify_Credkart_url_001 - 51 - Testcase test_verify_Credkart_url_001 is passed
+2026-02-11 16:14:06,207 - INFO - test_verify_Credkart_url_001 - 52 - Taking screenshot
+2026-02-11 16:14:06,207 - INFO - test_verify_Credkart_url_001 - 52 - Taking screenshot
+2026-02-11 16:14:06,327 - INFO - test_Credkart_login_002 - 68 - Opening browser and getting https://automation.credence.in/login
+2026-02-11 16:14:06,327 - INFO - test_Credkart_login_002 - 68 - Opening browser and getting https://automation.credence.in/login
+2026-02-11 16:14:06,327 - INFO - test_Credkart_login_002 - 77 - Entering the Email Credencetest@test.com
+2026-02-11 16:14:06,327 - INFO - test_Credkart_login_002 - 77 - Entering the Email Credencetest@test.com
+2026-02-11 16:14:06,378 - INFO - test_Credkart_registration_003 - 131 - Opening browser and getting https://automation.credence.in/register
+2026-02-11 16:14:06,378 - INFO - test_Credkart_registration_003 - 131 - Opening browser and getting https://automation.credence.in/register
+2026-02-11 16:14:06,393 - INFO - test_Credkart_registration_003 - 134 - Generated fake data for username--> frogers and email --> randolphrobert@example.com
+2026-02-11 16:14:06,393 - INFO - test_Credkart_registration_003 - 134 - Generated fake data for username--> frogers and email --> randolphrobert@example.com
+2026-02-11 16:14:06,397 - INFO - test_Credkart_registration_003 - 138 - Entering the Username--> frogers
+2026-02-11 16:14:06,397 - INFO - test_Credkart_registration_003 - 138 - Entering the Username--> frogers
+2026-02-11 16:14:06,938 - INFO - test_verify_Credkart_url_001 - 59 - Testcase test_verify_Credkart_url_001 is completed
+2026-02-11 16:14:06,938 - INFO - test_verify_Credkart_url_001 - 59 - Testcase test_verify_Credkart_url_001 is completed
+2026-02-11 16:14:07,037 - INFO - test_Credkart_login_002 - 84 - Entering the password
+2026-02-11 16:14:07,037 - INFO - test_Credkart_login_002 - 84 - Entering the password
+2026-02-11 16:14:07,084 - INFO - test_Credkart_registration_003 - 141 - Entering the Email--> randolphrobert@example.com
+2026-02-11 16:14:07,084 - INFO - test_Credkart_registration_003 - 141 - Entering the Email--> randolphrobert@example.com
+2026-02-11 16:14:07,117 - INFO - test_Credkart_login_002 - 90 - Clicking on login button
+2026-02-11 16:14:07,117 - INFO - test_Credkart_login_002 - 90 - Clicking on login button
+2026-02-11 16:14:07,324 - INFO - test_Credkart_registration_003 - 144 - Entering the Password
+2026-02-11 16:14:07,324 - INFO - test_Credkart_registration_003 - 144 - Entering the Password
+2026-02-11 16:14:07,425 - INFO - test_Credkart_registration_003 - 147 - Entering the Confirm Password
+2026-02-11 16:14:07,425 - INFO - test_Credkart_registration_003 - 147 - Entering the Confirm Password
+2026-02-11 16:14:07,522 - INFO - test_Credkart_registration_003 - 150 - Clicking on register button
+2026-02-11 16:14:07,522 - INFO - test_Credkart_registration_003 - 150 - Clicking on register button
+2026-02-11 16:14:08,238 - INFO - test_Credkart_login_002 - 110 - Checking the login status
+2026-02-11 16:14:08,238 - INFO - test_Credkart_login_002 - 110 - Checking the login status
+2026-02-11 16:14:08,374 - INFO - test_Credkart_login_002 - 112 - User login successful and taking screenshot
+2026-02-11 16:14:08,374 - INFO - test_Credkart_login_002 - 112 - User login successful and taking screenshot
+2026-02-11 16:14:08,498 - INFO - test_Credkart_login_002 - 114 - Clicking on menu button
+2026-02-11 16:14:08,498 - INFO - test_Credkart_login_002 - 114 - Clicking on menu button
+2026-02-11 16:14:08,556 - INFO - test_Credkart_login_002 - 116 - Clicking on logout button
+2026-02-11 16:14:08,556 - INFO - test_Credkart_login_002 - 116 - Clicking on logout button
+2026-02-11 16:14:08,594 - INFO - test_Credkart_registration_003 - 154 - User registration successful and taking screenshot
+2026-02-11 16:14:08,594 - INFO - test_Credkart_registration_003 - 154 - User registration successful and taking screenshot
+2026-02-11 16:14:08,653 - INFO - test_Credkart_login_002 - 122 - Testcase test_Credkart_login_002 is completed
+2026-02-11 16:14:08,653 - INFO - test_Credkart_login_002 - 122 - Testcase test_Credkart_login_002 is completed
+2026-02-11 16:14:08,771 - INFO - test_Credkart_registration_003 - 156 - Clicking on menu button
+2026-02-11 16:14:08,771 - INFO - test_Credkart_registration_003 - 156 - Clicking on menu button
+2026-02-11 16:14:08,828 - INFO - test_Credkart_registration_003 - 158 - Clicking on logout button
+2026-02-11 16:14:08,828 - INFO - test_Credkart_registration_003 - 158 - Clicking on logout button
+2026-02-11 16:14:08,882 - INFO - test_Credkart_registration_003 - 164 - Testcase test_Credkart_registration_003 is completed
+2026-02-11 16:14:08,882 - INFO - test_Credkart_registration_003 - 164 - Testcase test_Credkart_registration_003 is completed
+2026-02-11 17:18:57,651 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-11 17:18:57,651 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-11 17:18:57,652 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-11 17:18:57,652 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-11 17:18:57,869 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-11 17:18:57,869 - INFO - test_Credkart_login_excel_ddt_004 - 32 - Testcase test_Credkart_login_excel_ddt_004 is started
+2026-02-11 17:18:57,869 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
+2026-02-11 17:18:57,869 - INFO - test_Credkart_login_excel_ddt_004 - 34 - Reading data from excel
